@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="128" viewBox="0 0 420 128" role="img" aria-label="Mosyen">
+  <defs>
+    <radialGradient id="g_mosyen" cx="12%" cy="20%" r="72%">
+      <stop offset="0%" stop-color="#9f2a3b" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#12151c" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="c_mosyen">
+      <rect x="0.5" y="0.5" width="419" height="127" rx="16"/>
+    </clipPath>
+    <clipPath id="l_mosyen">
+      <rect x="18" y="32" width="64" height="64" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="419" height="127" rx="16" fill="#12151c" stroke="#262b36"/>
+  <rect x="0.5" y="0.5" width="419" height="127" rx="16" fill="url(#g_mosyen)" clip-path="url(#c_mosyen)"/>
+  <rect x="0.5" y="26" width="3.5" height="76" rx="2" fill="#9f2a3b"/>
+
+  <!-- Large Official Brand Logo (64x64) -->
+  <rect x="17.5" y="31.5" width="65" height="65" rx="16.5" fill="none" stroke="#262b36"/>
+  <image href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAgMTIwIj48ZGVmcz48Y2xpcFBhdGggaWQ9ImsiPjxyZWN0IHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIiByeD0iMjciLz48L2NsaXBQYXRoPjwvZGVmcz48ZyBjbGlwLXBhdGg9InVybCgjaykiPjxyZWN0IHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIiBmaWxsPSIjN0IxRTJCIi8+PHJlY3QgeT0iMCIgd2lkdGg9IjEyMCIgaGVpZ2h0PSIyNCIgZmlsbD0iIzBGMEYwRiIvPjxwYXRoIGQ9Ik0tNiAwaDEwbC0xMCAyNGgtMTB6IiBmaWxsPSIjZmZmIi8+PHBhdGggZD0iTTE0IDBoMTBsLTEwIDI0aC0xMHoiIGZpbGw9IiNmZmYiLz48cGF0aCBkPSJNMzQgMGgxMGwtMTAgMjRoLTEweiIgZmlsbD0iI2ZmZiIvPjxwYXRoIGQ9Ik01NCAwaDEwbC0xMCAyNGgtMTB6IiBmaWxsPSIjZmZmIi8+PHBhdGggZD0iTTc0IDBoMTBsLTEwIDI0aC0xMHoiIGZpbGw9IiNmZmYiLz48cGF0aCBkPSJNOTQgMGgxMGwtMTAgMjRoLTEweiIgZmlsbD0iI2ZmZiIvPjxwYXRoIGQ9Ik0xMTQgMGgxMGwtMTAgMjRoLTEweiIgZmlsbD0iI2ZmZiIvPjxwYXRoIGQ9Ik0xMzQgMGgxMGwtMTAgMjRoLTEweiIgZmlsbD0iI2ZmZiIvPjxkZWZzPjxsaW5lYXJHcmFkaWVudCBpZD0icGIiIHgxPSIwIiB5MT0iMCIgeDI9IjAiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiNDOUE5QTMiLz48c3RvcCBvZmZzZXQ9Ii4zIiBzdG9wLWNvbG9yPSIjRUFEQ0QxIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjRjZFRUU3Ii8+PC9saW5lYXJHcmFkaWVudD48ZmlsdGVyIGlkPSJibCIgeD0iLTEwJSIgeT0iLTIwJSIgd2lkdGg9IjEyMCUiIGhlaWdodD0iMTQwJSI+PGZlVHVyYnVsZW5jZSB0eXBlPSJmcmFjdGFsTm9pc2UiIGJhc2VGcmVxdWVuY3k9IjAuNTUgMC4wNiIgbnVtT2N0YXZlcz0iMiIgc2VlZD0iNCIvPjxmZURpc3BsYWNlbWVudE1hcCBpbj0iU291cmNlR3JhcGhpYyIgc2NhbGU9IjExIiB4Q2hhbm5lbFNlbGVjdG9yPSJSIiB5Q2hhbm5lbFNlbGVjdG9yPSJHIi8+PGZlR2F1c3NpYW5CbHVyIHN0ZERldmlhdGlvbj0iLjQ1Ii8+PC9maWx0ZXI+PC9kZWZzPjxwYXRoIGQ9Ik0yIDEyNCBDNCA5OCAyOCA4NSA2MCA4NSBDOTIgODUgMTE2IDk4IDExOCAxMjQgWiIgZmlsbD0idXJsKCNwYikiIGZpbHRlcj0idXJsKCNibCkiLz48L2c+PGVsbGlwc2UgY3g9IjQyIiBjeT0iNjYiIHJ4PSIxMSIgcnk9IjEzLjUiIGZpbGw9IiMwRjBGMEYiLz48Y2lyY2xlIGN4PSI0NS41IiBjeT0iNjEuNSIgcj0iMy42IiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iMzguNSIgY3k9IjcxIiByPSIxLjYiIGZpbGw9IiNmZmYiLz48ZWxsaXBzZSBjeD0iNzgiIGN5PSI2NiIgcng9IjExIiByeT0iMTMuNSIgZmlsbD0iIzBGMEYwRiIvPjxjaXJjbGUgY3g9IjgxLjUiIGN5PSI2MS41IiByPSIzLjYiIGZpbGw9IiNmZmYiLz48Y2lyY2xlIGN4PSI3NC41IiBjeT0iNzEiIHI9IjEuNiIgZmlsbD0iI2ZmZiIvPjxwYXRoIGQ9Ik01NCA5MHE2IDYgMTIgMCIgc3Ryb2tlPSIjMEYwRjBGIiBzdHJva2Utd2lkdGg9IjMuNCIgZmlsbD0ibm9uZSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PC9zdmc+" x="18" y="32" width="64" height="64" clip-path="url(#l_mosyen)"/>
+
+  <!-- Top-right subtle link arrow -->
+  <path d="M394 24h8v8M402 24l-9 9" fill="none" stroke="#52525b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Brand Name -->
+  <text x="98" y="42" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="18.5" font-weight="750" letter-spacing="-0.3" fill="#f8fafc">Mosyen</text>
+
+  <!-- Domain URL in Brand Accent -->
+  <text x="98" y="60" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" fill="#9f2a3b">mosyen.com</text>
+
+  <!-- Crisp 2-line Description -->
+  <text x="98" y="83" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.6" fill="#a1a1aa">Turn one sentence into a narrated motion</text>
+  <text x="98" y="101" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.6" fill="#a1a1aa">video with AI voiceover, captions &amp; mix.</text>
+</svg>

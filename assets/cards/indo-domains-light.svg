@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="128" viewBox="0 0 420 128" role="img" aria-label="indo.domains">
+  <defs>
+    <radialGradient id="g_indodomains" cx="12%" cy="20%" r="72%">
+      <stop offset="0%" stop-color="#15803d" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="c_indodomains">
+      <rect x="0.5" y="0.5" width="419" height="127" rx="16"/>
+    </clipPath>
+    <clipPath id="l_indodomains">
+      <rect x="18" y="32" width="64" height="64" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="419" height="127" rx="16" fill="#ffffff" stroke="#e4e4e7"/>
+  <rect x="0.5" y="0.5" width="419" height="127" rx="16" fill="url(#g_indodomains)" clip-path="url(#c_indodomains)"/>
+  <rect x="0.5" y="26" width="3.5" height="76" rx="2" fill="#15803d"/>
+
+  <!-- Large Official Brand Logo (64x64) -->
+  <rect x="17.5" y="31.5" width="65" height="65" rx="16.5" fill="none" stroke="#e4e4e7"/>
+  <image href="data:image/png;base64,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" x="18" y="32" width="64" height="64" clip-path="url(#l_indodomains)"/>
+
+  <!-- Top-right subtle link arrow -->
+  <path d="M394 24h8v8M402 24l-9 9" fill="none" stroke="#a1a1aa" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Brand Name -->
+  <text x="98" y="42" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="18.5" font-weight="750" letter-spacing="-0.3" fill="#09090b">indo.domains</text>
+
+  <!-- Domain URL in Brand Accent -->
+  <text x="98" y="60" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" fill="#15803d">indo.domains</text>
+
+  <!-- Crisp 2-line Description -->
+  <text x="98" y="83" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.6" fill="#52525b">Indonesian domain registrar built for AI</text>
+  <text x="98" y="101" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.6" fill="#52525b">agents, with native MCP and API access.</text>
+</svg>

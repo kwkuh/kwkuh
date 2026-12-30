@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="128" viewBox="0 0 420 128" role="img" aria-label="a-i.sh">
+  <defs>
+    <radialGradient id="g_aish" cx="12%" cy="20%" r="72%">
+      <stop offset="0%" stop-color="#0f766e" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="c_aish">
+      <rect x="0.5" y="0.5" width="419" height="127" rx="16"/>
+    </clipPath>
+    <clipPath id="l_aish">
+      <rect x="18" y="32" width="64" height="64" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="419" height="127" rx="16" fill="#ffffff" stroke="#e4e4e7"/>
+  <rect x="0.5" y="0.5" width="419" height="127" rx="16" fill="url(#g_aish)" clip-path="url(#c_aish)"/>
+  <rect x="0.5" y="26" width="3.5" height="76" rx="2" fill="#0f766e"/>
+
+  <!-- Large Official Brand Logo (64x64) -->
+  <rect x="17.5" y="31.5" width="65" height="65" rx="16.5" fill="none" stroke="#e4e4e7"/>
+  <image href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+CiAgPGRlZnM+CiAgICA8cmFkaWFsR3JhZGllbnQgaWQ9ImJnIiBjeD0iMzUlIiBjeT0iMjglIiByPSI3MiUiPgogICAgICA8c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMWIyMjMyIi8+CiAgICAgIDxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iIzBiMGIwYyIvPgogICAgPC9yYWRpYWxHcmFkaWVudD4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0ib3JiIiB4MT0iMTUlIiB5MT0iMTUlIiB4Mj0iODUlIiB5Mj0iODUlIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iIzBkOTQ4OCIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjYwJSIgc3RvcC1jb2xvcj0iIzNmZDZjYyIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiNmMGZkZmEiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9InJpbmciIHgxPSIwJSIgeTE9IjAlIiB4Mj0iMTAwJSIgeTI9IjEwMCUiPgogICAgICA8c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjOTlmNmU0IiBzdG9wLW9wYWNpdHk9IjAuOTUiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjMGQ5NDg4IiBzdG9wLW9wYWNpdHk9IjAuNDUiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgPC9kZWZzPgogIDxyZWN0IHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgcng9IjE2IiBmaWxsPSJ1cmwoI2JnKSIvPgogIDxyZWN0IHg9IjEuNSIgeT0iMS41IiB3aWR0aD0iNjEiIGhlaWdodD0iNjEiIHJ4PSIxNC41IiBmaWxsPSJub25lIiBzdHJva2U9InJnYmEoMTUzLDI0NiwyMjgsMC4zNSkiIHN0cm9rZS13aWR0aD0iMS41Ii8+CiAgPGVsbGlwc2UgY3g9IjMyIiBjeT0iMzIiIHJ4PSIyMiIgcnk9IjkuNSIgdHJhbnNmb3JtPSJyb3RhdGUoLTI0IDMyIDMyKSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ1cmwoI3JpbmcpIiBzdHJva2Utd2lkdGg9IjIuMiIvPgogIDxjaXJjbGUgY3g9IjMyIiBjeT0iMzIiIHI9IjE0IiBmaWxsPSJ1cmwoI29yYikiLz4KICA8ZWxsaXBzZSBjeD0iMzIiIGN5PSIzMiIgcng9IjYuNSIgcnk9IjE0IiBmaWxsPSJub25lIiBzdHJva2U9InJnYmEoMjU1LDI1NSwyNTUsMC40NSkiIHN0cm9rZS13aWR0aD0iMS41Ii8+CiAgPGxpbmUgeDE9IjE4IiB5MT0iMzIiIHgyPSI0NiIgeTI9IjMyIiBzdHJva2U9InJnYmEoMjU1LDI1NSwyNTUsMC40NSkiIHN0cm9rZS13aWR0aD0iMS41Ii8+CiAgPGNpcmNsZSBjeD0iNDkiIGN5PSIyMyIgcj0iMyIgZmlsbD0iI2YwZmRmYSIvPgo8L3N2Zz4K" x="18" y="32" width="64" height="64" clip-path="url(#l_aish)"/>
+
+  <!-- Top-right subtle link arrow -->
+  <path d="M394 24h8v8M402 24l-9 9" fill="none" stroke="#a1a1aa" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Brand Name -->
+  <text x="98" y="42" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="18.5" font-weight="750" letter-spacing="-0.3" fill="#09090b">a-i.sh</text>
+
+  <!-- Domain URL in Brand Accent -->
+  <text x="98" y="60" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" fill="#0f766e">a-i.sh</text>
+
+  <!-- Crisp 2-line Description -->
+  <text x="98" y="83" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.6" fill="#52525b">Twin AI subdomain registry with instant</text>
+  <text x="98" y="101" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.6" fill="#52525b">Cloudflare DNS provisioning and MCP.</text>
+</svg>
