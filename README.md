@@ -3,8 +3,7 @@
       <source media="(prefers-color-scheme: dark)" srcset="assets/cards/hero-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="assets/cards/hero-light.svg" />
       <img src="assets/cards/hero-light.svg" alt="CTO @ Ai.co.id" width="100%" />
-    </picture>
-  </a>
+    </picture></a>
 </p>
 
 ### Building
@@ -18,8 +17,7 @@
       <source media="(prefers-color-scheme: dark)" srcset="assets/cards/indo-domains-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="assets/cards/indo-domains-light.svg" />
       <img src="assets/cards/indo-domains-light.svg" alt="indo.domains" width="49%" />
-    </picture>
-  </a>
+    </picture></a>
 </p>
 
 <p align="center">
@@ -31,8 +29,7 @@
       <source media="(prefers-color-scheme: dark)" srcset="assets/cards/pulaudomain-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="assets/cards/pulaudomain-light.svg" />
       <img src="assets/cards/pulaudomain-light.svg" alt="pulaudomain" width="49%" />
-    </picture>
-  </a>
+    </picture></a>
 </p>
 
 <p align="center">
@@ -44,8 +41,7 @@
       <source media="(prefers-color-scheme: dark)" srcset="assets/cards/computer-bot-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="assets/cards/computer-bot-light.svg" />
       <img src="assets/cards/computer-bot-light.svg" alt="computer.bot" width="49%" />
-    </picture>
-  </a>
+    </picture></a>
 </p>
 
 <p align="center">
@@ -57,8 +53,7 @@
       <source media="(prefers-color-scheme: dark)" srcset="assets/cards/openindo-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="assets/cards/openindo-light.svg" />
       <img src="assets/cards/openindo-light.svg" alt="OpenIndo" width="49%" />
-    </picture>
-  </a>
+    </picture></a>
 </p>
 
 <p align="center">
@@ -70,8 +65,7 @@
       <source media="(prefers-color-scheme: dark)" srcset="assets/cards/a-i-sh-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="assets/cards/a-i-sh-light.svg" />
       <img src="assets/cards/a-i-sh-light.svg" alt="a-i.sh" width="49%" />
-    </picture>
-  </a>
+    </picture></a>
 </p>
 
 <p align="center">
@@ -83,8 +77,7 @@
       <source media="(prefers-color-scheme: dark)" srcset="assets/cards/claudecodemotion-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="assets/cards/claudecodemotion-light.svg" />
       <img src="assets/cards/claudecodemotion-light.svg" alt="Claude Code Motion" width="49%" />
-    </picture>
-  </a>
+    </picture></a>
 </p>
 
 ### Open Source
