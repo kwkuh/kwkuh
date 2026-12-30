@@ -26,7 +26,6 @@ def load_logo_as_data_uri(filename: str) -> str:
 
 def build_hero(theme: str) -> str:
     dark = theme == "dark"
-    bg = "#0d1117" if dark else "#ffffff"
     card_bg = "#12151c" if dark else "#fafafa"
     border = "#272c36" if dark else "#e4e4e7"
     title_fg = "#f8fafc" if dark else "#09090b"
@@ -34,44 +33,40 @@ def build_hero(theme: str) -> str:
     pill_bg = "#1e222d" if dark else "#f4f4f5"
     pill_border = "#323846" if dark else "#e4e4e7"
     pill_fg = "#e4e4e7" if dark else "#27272a"
-    glow_op = "0.22" if dark else "0.10"
-    logo_uri = load_logo_as_data_uri("ai-co-id.svg")
+    glow_op = "0.28" if dark else "0.13"
+    logo_uri = load_logo_as_data_uri("ai-co-id-pet.png")
 
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="860" height="172" viewBox="0 0 860 172" role="img" aria-label="CTO at Ai.co.id">
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="860" height="176" viewBox="0 0 860 176" role="img" aria-label="CTO at Ai.co.id">
   <defs>
-    <radialGradient id="heroGlow" cx="10%" cy="15%" r="65%">
-      <stop offset="0%" stop-color="#f59e0b" stop-opacity="{glow_op}"/>
-      <stop offset="55%" stop-color="#6366f1" stop-opacity="0.06"/>
+    <radialGradient id="heroGlow" cx="10%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#be123c" stop-opacity="{glow_op}"/>
+      <stop offset="55%" stop-color="#f43f5e" stop-opacity="0.06"/>
       <stop offset="100%" stop-color="{card_bg}" stop-opacity="0"/>
     </radialGradient>
     <clipPath id="heroClip">
-      <rect x="0.5" y="0.5" width="859" height="171" rx="18"/>
-    </clipPath>
-    <clipPath id="heroLogoClip">
-      <rect x="32" y="42" width="84" height="84" rx="20"/>
+      <rect x="0.5" y="0.5" width="859" height="175" rx="18"/>
     </clipPath>
   </defs>
-  <rect x="0.5" y="0.5" width="859" height="171" rx="18" fill="{card_bg}" stroke="{border}"/>
-  <rect x="0.5" y="0.5" width="859" height="171" rx="18" fill="url(#heroGlow)" clip-path="url(#heroClip)"/>
+  <rect x="0.5" y="0.5" width="859" height="175" rx="18" fill="{card_bg}" stroke="{border}"/>
+  <rect x="0.5" y="0.5" width="859" height="175" rx="18" fill="url(#heroGlow)" clip-path="url(#heroClip)"/>
 
-  <!-- Official Ai.co.id Brand Mark -->
-  <rect x="31" y="41" width="86" height="86" rx="21" fill="none" stroke="{border}" stroke-width="1.5"/>
-  <image href="{logo_uri}" x="32" y="42" width="84" height="84" clip-path="url(#heroLogoClip)"/>
+  <!-- Official Ai.co.id Maroon Pet Mascot (unclipped so antenna pops cleanly) -->
+  <image href="{logo_uri}" x="26" y="34" width="104" height="104" preserveAspectRatio="xMidYMid meet"/>
 
   <!-- Role Badge -->
-  <rect x="140" y="34" width="118" height="24" rx="12" fill="{pill_bg}" stroke="{pill_border}"/>
-  <circle cx="154" cy="46" r="3.5" fill="#22c55e"/>
-  <text x="164" y="50" font-family="{MONO}" font-size="11" font-weight="600" fill="{pill_fg}">JAKARTA, ID</text>
+  <rect x="148" y="36" width="118" height="24" rx="12" fill="{pill_bg}" stroke="{pill_border}"/>
+  <circle cx="162" cy="48" r="3.5" fill="#22c55e"/>
+  <text x="172" y="52" font-family="{MONO}" font-size="11" font-weight="600" fill="{pill_fg}">JAKARTA, ID</text>
 
   <!-- Main Headline -->
-  <text x="140" y="96" font-family="{FONT}" font-size="34" font-weight="800" letter-spacing="-0.8" fill="{title_fg}">CTO @ Ai.co.id</text>
+  <text x="148" y="98" font-family="{FONT}" font-size="35" font-weight="800" letter-spacing="-0.8" fill="{title_fg}">CTO @ Ai.co.id</text>
 
   <!-- Subline -->
-  <text x="140" y="124" font-family="{FONT}" font-size="15.5" font-weight="500" fill="{sub_fg}">Kukuh Laksana  ·  Building AI products, domain infrastructure, and open-source tools.</text>
+  <text x="148" y="128" font-family="{FONT}" font-size="15.5" font-weight="500" fill="{sub_fg}">Kukuh Laksana  ·  Building AI products, domain infrastructure, and open-source tools.</text>
 
   <!-- Right subtle domain tag -->
-  <rect x="742" y="34" width="88" height="26" rx="13" fill="{pill_bg}" stroke="{pill_border}"/>
-  <text x="786" y="51" text-anchor="middle" font-family="{MONO}" font-size="12" font-weight="600" fill="{pill_fg}">ai.co.id</text>
+  <rect x="742" y="36" width="88" height="26" rx="13" fill="{pill_bg}" stroke="{pill_border}"/>
+  <text x="786" y="53" text-anchor="middle" font-family="{MONO}" font-size="12" font-weight="600" fill="{pill_fg}">ai.co.id</text>
 </svg>
 '''
 
