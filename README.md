@@ -30,6 +30,7 @@
 
 ### Open Source
 
+- **[clawdos](https://github.com/kwkuh/clawdos)** · Self-hosted control plane and multi-tenant agent runtime for OpenClaw (Next.js, Prisma, BullMQ)
 - **[chathermes](https://github.com/kwkuh/chathermes)** · Self-hosted, multi-tenant AI agent SaaS platform on hermes-agent
 - **[open-domain](https://github.com/kwkuh/open-domain)** · Single-binary domain, RDAP, WHOIS, DNS, dev-dns, and native MCP toolkit
 - **[rattlepdf](https://github.com/kwkuh/rattlepdf)** · 100% offline PDF toolkit in a single static binary with formally verified redaction
