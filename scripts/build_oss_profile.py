@@ -196,7 +196,7 @@ def build_pixel_hero(theme: str) -> str:
     nusantara = build_nusantara_pixel_map(546, 84, 6, land, land_hi, accent, green)
     mascot = build_pixel_mascot(814, 182, 4, dark)
 
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="920" height="296" viewBox="0 0 920 296" shape-rendering="crispEdges" role="img" aria-label="Kukuh (@kwkuh) · OpenIndo &amp; indo.domains">
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="920" height="296" viewBox="0 0 920 296" shape-rendering="crispEdges" role="img" aria-label="kwkuh (Kukuh) - kuh · OpenIndo &amp; indo.domains">
   <rect x="0" y="0" width="920" height="296" fill="{bg}"/>
   <rect x="2" y="2" width="916" height="292" fill="none" stroke="{border}" stroke-width="4"/>
   <rect x="8" y="8" width="904" height="280" fill="none" stroke="{grid_col}" stroke-width="2"/>
@@ -216,8 +216,8 @@ def build_pixel_hero(theme: str) -> str:
   <g>
     {title_pixels}
   </g>
-  <text x="228" y="84" font-family="{MONO}" font-size="14" font-weight="700" fill="{accent}">@kwkuh</text>
-  <text x="228" y="104" font-family="{FONT}" font-size="13" font-weight="600" fill="{muted}">Kukuh · OpenIndo &amp; indo.domains</text>
+  <text x="228" y="84" font-family="{MONO}" font-size="14" font-weight="700" fill="{accent}">kwkuh (Kukuh) - kuh</text>
+  <text x="228" y="104" font-family="{FONT}" font-size="13" font-weight="600" fill="{muted}">OpenIndo &amp; indo.domains</text>
 
   {term_box}
   <rect x="32" y="138" width="468" height="24" fill="#18202c"/>

@@ -3,7 +3,7 @@
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/cards/oss-hero-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="assets/cards/oss-hero-light.svg" />
-      <img src="assets/cards/oss-hero-dark.svg" alt="Kukuh (@kwkuh) · OpenIndo &amp; indo.domains" width="100%" />
+      <img src="assets/cards/oss-hero-dark.svg" alt="kwkuh (Kukuh) - kuh · OpenIndo &amp; indo.domains" width="100%" />
     </picture>
   </a>
 </p>
