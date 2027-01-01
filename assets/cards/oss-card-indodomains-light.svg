@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="452" height="158" viewBox="0 0 452 158" role="img" aria-label="indo.domains">
+  <rect x="0" y="0" width="452" height="158" fill="#f4f1ea"/>
+  <g shape-rendering="crispEdges">
+    <polygon points="12,8 444,8 444,12 448,12 448,150 444,150 444,154 12,154 12,150 8,150 8,12 12,12" fill="#d6d1c4"/>
+  <polygon points="8,4 440,4 440,8 444,8 444,146 440,146 440,150 8,150 8,146 4,146 4,8 8,8" fill="#fffdf9" stroke="#18181b" stroke-width="2"/>
+    <rect x="8" y="6" width="432" height="4" fill="#2563eb"/>
+    <rect x="20" y="22" width="48" height="48" fill="#ffffff" stroke="#18181b" stroke-width="2"/>
+  </g>
+  <!-- Official Colored Logo -->
+  <image href="data:image/png;base64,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" x="26" y="28" width="36" height="36" preserveAspectRatio="xMidYMid meet"/>
+
+  <!-- Title & Tag -->
+  <text x="80" y="42" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#18181b">indo.domains</text>
+  <rect x="80" y="50" width="154" height="18" fill="#ece7dc" shape-rendering="crispEdges"/>
+  <text x="88" y="62.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700" fill="#2563eb">DOMAIN INFRA · API/MCP</text>
+
+  <!-- Description -->
+  <text x="20" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.5" fill="#52525b">Indonesian domain platform &amp; founding registrar</text>
+  <text x="20" y="109" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.5" fill="#52525b">built for developers, automation, and AI agents.</text>
+
+  <!-- Pixel Stat Chips -->
+  <g shape-rendering="crispEdges">
+    <rect x="20" y="121" width="184" height="20" fill="#ece7dc" stroke="#18181b" stroke-width="1"/>
+    <rect x="212" y="121" width="218" height="20" fill="#ece7dc" stroke="#18181b" stroke-width="1"/>
+  </g>
+  <text x="30" y="135" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" fill="#18181b">50,000+ domains</text>
+  <text x="222" y="135" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" fill="#2563eb">10,000+ users</text>
+</svg>

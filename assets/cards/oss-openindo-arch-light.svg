@@ -2,7 +2,6 @@
   <rect x="0" y="0" width="920" height="346" fill="#f4f1ea"/>
   <rect x="2" y="2" width="916" height="342" fill="none" stroke="#18181b" stroke-width="4"/>
 
-  <!-- Top Chassis Header Bar -->
   <rect x="4" y="4" width="912" height="32" fill="#e5e0d5"/>
   <rect x="18" y="16" width="8" height="8" fill="#ef3340"/>
   <rect x="32" y="16" width="8" height="8" fill="#f59e0b"/>
@@ -10,20 +9,17 @@
   <text x="68" y="24" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" fill="#18181b">OPENINDO/OPENINDO.COM // PIXEL ARCHITECTURE BLUEPRINT</text>
   <text x="900" y="24" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" fill="#ef3340">[ MIT · ZERO-DEP ]</text>
 
-  <!-- 90-degree Pixel Circuit Traces connecting 4 modules to Center Hub -->
   <g stroke="#a8a29e" stroke-width="4" fill="none">
     <path d="M 404 114 L 444 114 L 444 146"/>
     <path d="M 516 114 L 476 114 L 476 146"/>
     <path d="M 404 260 L 444 260 L 444 222"/>
     <path d="M 516 260 L 476 260 L 476 222"/>
   </g>
-  <!-- Glowing Circuit Signal Dots -->
   <rect x="441" y="111" width="6" height="6" fill="#ef3340"/>
   <rect x="473" y="111" width="6" height="6" fill="#38bdf8"/>
   <rect x="441" y="257" width="6" height="6" fill="#22c55e"/>
   <rect x="473" y="257" width="6" height="6" fill="#f59e0b"/>
 
-  <!-- 4 Pixel Modules -->
   <polygon points="32,58 404,58 404,62 408,62 408,176 404,176 404,180 32,180 32,176 28,176 28,62 32,62" fill="#d6d1c4"/>
   <polygon points="28,54 400,54 400,58 404,58 404,172 400,172 400,176 28,176 28,172 24,172 24,58 28,58" fill="#fffdf9" stroke="#18181b" stroke-width="2"/><rect x="28" y="56" width="372" height="4" fill="#ef3340"/><rect x="40" y="72" width="36" height="36" fill="#ece7dc" stroke="#18181b" stroke-width="2"/><rect x="52" y="78" width="3" height="3" fill="#ef3340"/>
     <rect x="55" y="78" width="3" height="3" fill="#ef3340"/>
@@ -187,7 +183,6 @@
     <rect x="553" y="245" width="3" height="3" fill="#64748b"/>
     <rect x="556" y="245" width="3" height="3" fill="#64748b"/><text x="580" y="234" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700" fill="#18181b">NUSANTARA COMMUNITY</text><text x="580" y="250" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#f59e0b">● ACTIVE MODULE</text><rect x="532" y="264" width="348" height="16" fill="#ece7dc"/><text x="540" y="276" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#18181b">&gt; 88+ Cities Developer Wall (/wall)</text><text x="540" y="296" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#52525b">· Realtime .indo.dev Explore</text><text x="540" y="312" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#52525b">· Auto-Synced DOMAINS.md Bot</text>
 
-  <!-- Center Pixel Core Hub -->
   <polygon points="428,150 500,150 500,154 504,154 504,222 500,222 500,226 428,226 428,222 424,222 424,154 428,154" fill="#d6d1c4"/>
   <polygon points="424,146 496,146 496,150 500,150 500,218 496,218 496,222 424,222 424,218 420,218 420,150 424,150" fill="#ef3340" stroke="#18181b" stroke-width="2"/>
   <text x="460" y="176" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="800" fill="#ffffff">OPEN</text>
