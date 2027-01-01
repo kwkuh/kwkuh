@@ -1,9 +1,9 @@
 <p align="center">
   <a href="https://github.com/openindo/openindo.com">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/cards/oss-hero-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="assets/cards/oss-hero-light.svg" />
-      <img src="assets/cards/oss-hero-dark.svg" alt="kwkuh (Kukuh) - kuh · OpenIndo &amp; indo.domains" width="100%" />
+      <source media="(prefers-color-scheme: dark)" srcset="assets/cards/oss-hero-dark.svg?v=2" />
+      <source media="(prefers-color-scheme: light)" srcset="assets/cards/oss-hero-light.svg?v=2" />
+      <img src="assets/cards/oss-hero-dark.svg?v=2" alt="kwkuh (Kukuh) - kuh · OpenIndo &amp; indo.domains" width="100%" />
     </picture>
   </a>
 </p>
