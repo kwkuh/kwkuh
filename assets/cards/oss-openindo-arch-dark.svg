@@ -1,38 +1,196 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="860" height="338" viewBox="0 0 860 338" role="img" aria-label="OpenIndo Open-Source Architecture">
-  <rect x="0.5" y="0.5" width="859" height="337" rx="16" fill="#121720" stroke="#262c36"/>
-  <text x="24" y="30" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#94a3b8" letter-spacing="0.8">OPENINDO/OPENINDO.COM · OPEN-SOURCE ARCHITECTURE</text>
-  <text x="836" y="30" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#ef3340">MIT LICENSE</text>
-  
-  <g>
-    <rect x="24" y="50" width="396" height="126" rx="12" fill="#161d29" stroke="#262c36"/>
-    <rect x="24" y="50" width="396" height="3.5" rx="2" fill="#ef3340"/>
-    <circle cx="42" cy="72" r="4" fill="#ef3340"/>
-    <text x="52" y="76" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#f8fafc">.indo.dev Registry</text>
-    <text x="38" y="93" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.5" fill="#94a3b8">Community developer domain extension</text>
-    <rect x="38" y="104" width="368" height="17" rx="4" fill="#1e293b"/><text x="46" y="116" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#f8fafc">Free 5+ chars (GitHub Star)</text><rect x="38" y="125" width="368" height="17" rx="4" fill="#1e293b"/><text x="46" y="137" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#f8fafc">Anycast DNS &amp; 9 Presets</text><rect x="38" y="146" width="368" height="17" rx="4" fill="#1e293b"/><text x="46" y="158" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#f8fafc">Custom NS · RDAP / WHOIS</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="346" viewBox="0 0 920 346" shape-rendering="crispEdges" role="img" aria-label="OpenIndo Open-Source Pixel Blueprint">
+  <rect x="0" y="0" width="920" height="346" fill="#090d14"/>
+  <rect x="2" y="2" width="916" height="342" fill="none" stroke="#283244" stroke-width="4"/>
+
+  <!-- Top Chassis Header Bar -->
+  <rect x="4" y="4" width="912" height="32" fill="#161f2e"/>
+  <rect x="18" y="16" width="8" height="8" fill="#ef3340"/>
+  <rect x="32" y="16" width="8" height="8" fill="#f59e0b"/>
+  <rect x="46" y="16" width="8" height="8" fill="#22c55e"/>
+  <text x="68" y="24" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" fill="#f8fafc">OPENINDO/OPENINDO.COM // PIXEL ARCHITECTURE BLUEPRINT</text>
+  <text x="900" y="24" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" fill="#ef3340">[ MIT · ZERO-DEP ]</text>
+
+  <!-- 90-degree Pixel Circuit Traces connecting 4 modules to Center Hub -->
+  <g stroke="#334155" stroke-width="4" fill="none">
+    <path d="M 404 114 L 444 114 L 444 146"/>
+    <path d="M 516 114 L 476 114 L 476 146"/>
+    <path d="M 404 260 L 444 260 L 444 222"/>
+    <path d="M 516 260 L 476 260 L 476 222"/>
   </g>
-  <g>
-    <rect x="440" y="50" width="396" height="126" rx="12" fill="#161d29" stroke="#262c36"/>
-    <rect x="440" y="50" width="396" height="3.5" rx="2" fill="#3b82f6"/>
-    <circle cx="458" cy="72" r="4" fill="#3b82f6"/>
-    <text x="468" y="76" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#f8fafc">Zero-Dep CLI &amp; MCP</text>
-    <text x="454" y="93" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.5" fill="#94a3b8">AI-agent &amp; sandbox-native workflow</text>
-    <rect x="454" y="104" width="368" height="17" rx="4" fill="#1e293b"/><text x="462" y="116" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#f8fafc">npx github:openindo/openindo.com</text><rect x="454" y="125" width="368" height="17" rx="4" fill="#1e293b"/><text x="462" y="137" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#f8fafc">Claude · Codex · Cursor · Antigravity</text><rect x="454" y="146" width="368" height="17" rx="4" fill="#1e293b"/><text x="462" y="158" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#f8fafc">llms.txt · skills.md · OpenAPI</text>
-  </g>
-  <g>
-    <rect x="24" y="192" width="396" height="126" rx="12" fill="#161d29" stroke="#262c36"/>
-    <rect x="24" y="192" width="396" height="3.5" rx="2" fill="#10b981"/>
-    <circle cx="42" cy="214" r="4" fill="#10b981"/>
-    <text x="52" y="218" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#f8fafc">Open Developer Indexes</text>
-    <text x="38" y="235" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.5" fill="#94a3b8">Git-verified community directories</text>
-    <rect x="38" y="246" width="368" height="17" rx="4" fill="#1e293b"/><text x="46" y="258" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#f8fafc">259+ Free-Tier Services (/free)</text><rect x="38" y="267" width="368" height="17" rx="4" fill="#1e293b"/><text x="46" y="279" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#f8fafc">64+ Indonesian OSS Repos</text><rect x="38" y="288" width="368" height="17" rx="4" fill="#1e293b"/><text x="46" y="300" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#f8fafc">Automated Freshness Auditor</text>
-  </g>
-  <g>
-    <rect x="440" y="192" width="396" height="126" rx="12" fill="#161d29" stroke="#262c36"/>
-    <rect x="440" y="192" width="396" height="3.5" rx="2" fill="#f59e0b"/>
-    <circle cx="458" cy="214" r="4" fill="#f59e0b"/>
-    <text x="468" y="218" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#f8fafc">Nusantara Community</text>
-    <text x="454" y="235" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.5" fill="#94a3b8">Open identity for Indonesian builders</text>
-    <rect x="454" y="246" width="368" height="17" rx="4" fill="#1e293b"/><text x="462" y="258" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#f8fafc">88+ Cities Developer Wall (/wall)</text><rect x="454" y="267" width="368" height="17" rx="4" fill="#1e293b"/><text x="462" y="279" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#f8fafc">Realtime .indo.dev Explore</text><rect x="454" y="288" width="368" height="17" rx="4" fill="#1e293b"/><text x="462" y="300" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#f8fafc">Auto-Synced DOMAINS.md Bot</text>
-  </g>
+  <!-- Glowing Circuit Signal Dots -->
+  <rect x="441" y="111" width="6" height="6" fill="#ef3340"/>
+  <rect x="473" y="111" width="6" height="6" fill="#38bdf8"/>
+  <rect x="441" y="257" width="6" height="6" fill="#22c55e"/>
+  <rect x="473" y="257" width="6" height="6" fill="#f59e0b"/>
+
+  <!-- 4 Pixel Modules -->
+  <polygon points="32,58 404,58 404,62 408,62 408,176 404,176 404,180 32,180 32,176 28,176 28,62 32,62" fill="#04060a"/>
+  <polygon points="28,54 400,54 400,58 404,58 404,172 400,172 400,176 28,176 28,172 24,172 24,58 28,58" fill="#101622" stroke="#283244" stroke-width="2"/><rect x="28" y="56" width="372" height="4" fill="#ef3340"/><rect x="40" y="72" width="36" height="36" fill="#161f2e" stroke="#283244" stroke-width="2"/><rect x="52" y="78" width="3" height="3" fill="#ef3340"/>
+    <rect x="55" y="78" width="3" height="3" fill="#ef3340"/>
+    <rect x="58" y="78" width="3" height="3" fill="#ef3340"/>
+    <rect x="61" y="78" width="3" height="3" fill="#ef3340"/>
+    <rect x="49" y="81" width="3" height="3" fill="#ef3340"/>
+    <rect x="52" y="81" width="3" height="3" fill="#fca5a5"/>
+    <rect x="55" y="81" width="3" height="3" fill="#fca5a5"/>
+    <rect x="58" y="81" width="3" height="3" fill="#fca5a5"/>
+    <rect x="61" y="81" width="3" height="3" fill="#fca5a5"/>
+    <rect x="64" y="81" width="3" height="3" fill="#ef3340"/>
+    <rect x="46" y="84" width="3" height="3" fill="#ef3340"/>
+    <rect x="49" y="84" width="3" height="3" fill="#fca5a5"/>
+    <rect x="52" y="84" width="3" height="3" fill="#ef3340"/>
+    <rect x="55" y="84" width="3" height="3" fill="#ef3340"/>
+    <rect x="58" y="84" width="3" height="3" fill="#fca5a5"/>
+    <rect x="61" y="84" width="3" height="3" fill="#fca5a5"/>
+    <rect x="64" y="84" width="3" height="3" fill="#fca5a5"/>
+    <rect x="67" y="84" width="3" height="3" fill="#ef3340"/>
+    <rect x="46" y="87" width="3" height="3" fill="#ef3340"/>
+    <rect x="49" y="87" width="3" height="3" fill="#fca5a5"/>
+    <rect x="52" y="87" width="3" height="3" fill="#fca5a5"/>
+    <rect x="55" y="87" width="3" height="3" fill="#fca5a5"/>
+    <rect x="58" y="87" width="3" height="3" fill="#fca5a5"/>
+    <rect x="61" y="87" width="3" height="3" fill="#ef3340"/>
+    <rect x="64" y="87" width="3" height="3" fill="#fca5a5"/>
+    <rect x="67" y="87" width="3" height="3" fill="#ef3340"/>
+    <rect x="46" y="90" width="3" height="3" fill="#ef3340"/>
+    <rect x="49" y="90" width="3" height="3" fill="#fca5a5"/>
+    <rect x="52" y="90" width="3" height="3" fill="#ef3340"/>
+    <rect x="55" y="90" width="3" height="3" fill="#fca5a5"/>
+    <rect x="58" y="90" width="3" height="3" fill="#fca5a5"/>
+    <rect x="61" y="90" width="3" height="3" fill="#fca5a5"/>
+    <rect x="64" y="90" width="3" height="3" fill="#fca5a5"/>
+    <rect x="67" y="90" width="3" height="3" fill="#ef3340"/>
+    <rect x="46" y="93" width="3" height="3" fill="#ef3340"/>
+    <rect x="49" y="93" width="3" height="3" fill="#fca5a5"/>
+    <rect x="52" y="93" width="3" height="3" fill="#fca5a5"/>
+    <rect x="55" y="93" width="3" height="3" fill="#fca5a5"/>
+    <rect x="58" y="93" width="3" height="3" fill="#ef3340"/>
+    <rect x="61" y="93" width="3" height="3" fill="#ef3340"/>
+    <rect x="64" y="93" width="3" height="3" fill="#fca5a5"/>
+    <rect x="67" y="93" width="3" height="3" fill="#ef3340"/>
+    <rect x="49" y="96" width="3" height="3" fill="#ef3340"/>
+    <rect x="52" y="96" width="3" height="3" fill="#fca5a5"/>
+    <rect x="55" y="96" width="3" height="3" fill="#fca5a5"/>
+    <rect x="58" y="96" width="3" height="3" fill="#fca5a5"/>
+    <rect x="61" y="96" width="3" height="3" fill="#fca5a5"/>
+    <rect x="64" y="96" width="3" height="3" fill="#ef3340"/>
+    <rect x="52" y="99" width="3" height="3" fill="#ef3340"/>
+    <rect x="55" y="99" width="3" height="3" fill="#ef3340"/>
+    <rect x="58" y="99" width="3" height="3" fill="#ef3340"/>
+    <rect x="61" y="99" width="3" height="3" fill="#ef3340"/><text x="88" y="88" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700" fill="#f8fafc">.INDO.DEV REGISTRY</text><text x="88" y="104" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#ef3340">● ACTIVE MODULE</text><rect x="40" y="118" width="348" height="16" fill="#161f2e"/><text x="48" y="130" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#f8fafc">&gt; Free 5+ chars (GitHub Star)</text><text x="48" y="150" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#94a3b8">· Anycast DNS · 9 Presets · Custom NS</text><text x="48" y="166" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#94a3b8">· Public RDAP / WHOIS · Pixel Park</text><polygon points="524,58 896,58 896,62 900,62 900,176 896,176 896,180 524,180 524,176 520,176 520,62 524,62" fill="#04060a"/>
+  <polygon points="520,54 892,54 892,58 896,58 896,172 892,172 892,176 520,176 520,172 516,172 516,58 520,58" fill="#101622" stroke="#283244" stroke-width="2"/><rect x="520" y="56" width="372" height="4" fill="#38bdf8"/><rect x="532" y="72" width="36" height="36" fill="#161f2e" stroke="#283244" stroke-width="2"/><rect x="538" y="78" width="3" height="3" fill="#38bdf8"/>
+    <rect x="541" y="78" width="3" height="3" fill="#38bdf8"/>
+    <rect x="544" y="78" width="3" height="3" fill="#38bdf8"/>
+    <rect x="547" y="78" width="3" height="3" fill="#38bdf8"/>
+    <rect x="550" y="78" width="3" height="3" fill="#38bdf8"/>
+    <rect x="553" y="78" width="3" height="3" fill="#38bdf8"/>
+    <rect x="556" y="78" width="3" height="3" fill="#38bdf8"/>
+    <rect x="559" y="78" width="3" height="3" fill="#38bdf8"/>
+    <rect x="538" y="81" width="3" height="3" fill="#38bdf8"/>
+    <rect x="559" y="81" width="3" height="3" fill="#38bdf8"/>
+    <rect x="538" y="84" width="3" height="3" fill="#38bdf8"/>
+    <rect x="544" y="84" width="3" height="3" fill="#22c55e"/>
+    <rect x="559" y="84" width="3" height="3" fill="#38bdf8"/>
+    <rect x="538" y="87" width="3" height="3" fill="#38bdf8"/>
+    <rect x="547" y="87" width="3" height="3" fill="#22c55e"/>
+    <rect x="559" y="87" width="3" height="3" fill="#38bdf8"/>
+    <rect x="538" y="90" width="3" height="3" fill="#38bdf8"/>
+    <rect x="544" y="90" width="3" height="3" fill="#22c55e"/>
+    <rect x="550" y="90" width="3" height="3" fill="#f8fafc"/>
+    <rect x="553" y="90" width="3" height="3" fill="#f8fafc"/>
+    <rect x="559" y="90" width="3" height="3" fill="#38bdf8"/>
+    <rect x="538" y="93" width="3" height="3" fill="#38bdf8"/>
+    <rect x="559" y="93" width="3" height="3" fill="#38bdf8"/>
+    <rect x="538" y="96" width="3" height="3" fill="#38bdf8"/>
+    <rect x="559" y="96" width="3" height="3" fill="#38bdf8"/>
+    <rect x="538" y="99" width="3" height="3" fill="#38bdf8"/>
+    <rect x="541" y="99" width="3" height="3" fill="#38bdf8"/>
+    <rect x="544" y="99" width="3" height="3" fill="#38bdf8"/>
+    <rect x="547" y="99" width="3" height="3" fill="#38bdf8"/>
+    <rect x="550" y="99" width="3" height="3" fill="#38bdf8"/>
+    <rect x="553" y="99" width="3" height="3" fill="#38bdf8"/>
+    <rect x="556" y="99" width="3" height="3" fill="#38bdf8"/>
+    <rect x="559" y="99" width="3" height="3" fill="#38bdf8"/><text x="580" y="88" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700" fill="#f8fafc">ZERO-DEP CLI &amp; MCP</text><text x="580" y="104" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#38bdf8">● ACTIVE MODULE</text><rect x="532" y="118" width="348" height="16" fill="#161f2e"/><text x="540" y="130" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#f8fafc">&gt; npx github:openindo/openindo.com</text><text x="540" y="150" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#94a3b8">· Claude · Codex · Cursor · Antigravity</text><text x="540" y="166" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#94a3b8">· llms.txt · skills.md · OpenAPI 3.1</text><polygon points="32,204 404,204 404,208 408,208 408,322 404,322 404,326 32,326 32,322 28,322 28,208 32,208" fill="#04060a"/>
+  <polygon points="28,200 400,200 400,204 404,204 404,318 400,318 400,322 28,322 28,318 24,318 24,204 28,204" fill="#101622" stroke="#283244" stroke-width="2"/><rect x="28" y="202" width="372" height="4" fill="#22c55e"/><rect x="40" y="218" width="36" height="36" fill="#161f2e" stroke="#283244" stroke-width="2"/><rect x="49" y="224" width="3" height="3" fill="#22c55e"/>
+    <rect x="52" y="224" width="3" height="3" fill="#22c55e"/>
+    <rect x="55" y="224" width="3" height="3" fill="#22c55e"/>
+    <rect x="58" y="224" width="3" height="3" fill="#22c55e"/>
+    <rect x="61" y="224" width="3" height="3" fill="#22c55e"/>
+    <rect x="64" y="224" width="3" height="3" fill="#22c55e"/>
+    <rect x="49" y="227" width="3" height="3" fill="#22c55e"/>
+    <rect x="52" y="227" width="3" height="3" fill="#f8fafc"/>
+    <rect x="55" y="227" width="3" height="3" fill="#f8fafc"/>
+    <rect x="58" y="227" width="3" height="3" fill="#f8fafc"/>
+    <rect x="61" y="227" width="3" height="3" fill="#f8fafc"/>
+    <rect x="64" y="227" width="3" height="3" fill="#22c55e"/>
+    <rect x="49" y="230" width="3" height="3" fill="#22c55e"/>
+    <rect x="52" y="230" width="3" height="3" fill="#15803d"/>
+    <rect x="55" y="230" width="3" height="3" fill="#15803d"/>
+    <rect x="58" y="230" width="3" height="3" fill="#15803d"/>
+    <rect x="61" y="230" width="3" height="3" fill="#15803d"/>
+    <rect x="64" y="230" width="3" height="3" fill="#22c55e"/>
+    <rect x="49" y="233" width="3" height="3" fill="#22c55e"/>
+    <rect x="52" y="233" width="3" height="3" fill="#f8fafc"/>
+    <rect x="55" y="233" width="3" height="3" fill="#f8fafc"/>
+    <rect x="58" y="233" width="3" height="3" fill="#f8fafc"/>
+    <rect x="61" y="233" width="3" height="3" fill="#f8fafc"/>
+    <rect x="64" y="233" width="3" height="3" fill="#22c55e"/>
+    <rect x="49" y="236" width="3" height="3" fill="#22c55e"/>
+    <rect x="52" y="236" width="3" height="3" fill="#15803d"/>
+    <rect x="55" y="236" width="3" height="3" fill="#15803d"/>
+    <rect x="58" y="236" width="3" height="3" fill="#15803d"/>
+    <rect x="61" y="236" width="3" height="3" fill="#15803d"/>
+    <rect x="64" y="236" width="3" height="3" fill="#22c55e"/>
+    <rect x="49" y="239" width="3" height="3" fill="#22c55e"/>
+    <rect x="52" y="239" width="3" height="3" fill="#f8fafc"/>
+    <rect x="55" y="239" width="3" height="3" fill="#f8fafc"/>
+    <rect x="58" y="239" width="3" height="3" fill="#f8fafc"/>
+    <rect x="61" y="239" width="3" height="3" fill="#f8fafc"/>
+    <rect x="64" y="239" width="3" height="3" fill="#22c55e"/>
+    <rect x="49" y="242" width="3" height="3" fill="#22c55e"/>
+    <rect x="52" y="242" width="3" height="3" fill="#22c55e"/>
+    <rect x="55" y="242" width="3" height="3" fill="#22c55e"/>
+    <rect x="58" y="242" width="3" height="3" fill="#22c55e"/>
+    <rect x="61" y="242" width="3" height="3" fill="#22c55e"/>
+    <rect x="64" y="242" width="3" height="3" fill="#22c55e"/><text x="88" y="234" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700" fill="#f8fafc">OPEN DIRECTORIES</text><text x="88" y="250" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#22c55e">● ACTIVE MODULE</text><rect x="40" y="264" width="348" height="16" fill="#161f2e"/><text x="48" y="276" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#f8fafc">&gt; 259+ Free-Tier Services (/free)</text><text x="48" y="296" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#94a3b8">· 64+ Indonesian OSS Repos</text><text x="48" y="312" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#94a3b8">· Git-Verified · Freshness CI Auditor</text><polygon points="524,204 896,204 896,208 900,208 900,322 896,322 896,326 524,326 524,322 520,322 520,208 524,208" fill="#04060a"/>
+  <polygon points="520,200 892,200 892,204 896,204 896,318 892,318 892,322 520,322 520,318 516,318 516,204 520,204" fill="#101622" stroke="#283244" stroke-width="2"/><rect x="520" y="202" width="372" height="4" fill="#f59e0b"/><rect x="532" y="218" width="36" height="36" fill="#161f2e" stroke="#283244" stroke-width="2"/><rect x="547" y="224" width="3" height="3" fill="#f59e0b"/>
+    <rect x="550" y="224" width="3" height="3" fill="#f59e0b"/>
+    <rect x="544" y="227" width="3" height="3" fill="#f59e0b"/>
+    <rect x="547" y="227" width="3" height="3" fill="#f59e0b"/>
+    <rect x="550" y="227" width="3" height="3" fill="#f59e0b"/>
+    <rect x="553" y="227" width="3" height="3" fill="#f59e0b"/>
+    <rect x="541" y="230" width="3" height="3" fill="#f59e0b"/>
+    <rect x="544" y="230" width="3" height="3" fill="#f59e0b"/>
+    <rect x="547" y="230" width="3" height="3" fill="#fef3c7"/>
+    <rect x="550" y="230" width="3" height="3" fill="#fef3c7"/>
+    <rect x="553" y="230" width="3" height="3" fill="#f59e0b"/>
+    <rect x="556" y="230" width="3" height="3" fill="#f59e0b"/>
+    <rect x="541" y="233" width="3" height="3" fill="#f59e0b"/>
+    <rect x="544" y="233" width="3" height="3" fill="#f59e0b"/>
+    <rect x="547" y="233" width="3" height="3" fill="#fef3c7"/>
+    <rect x="550" y="233" width="3" height="3" fill="#fef3c7"/>
+    <rect x="553" y="233" width="3" height="3" fill="#f59e0b"/>
+    <rect x="556" y="233" width="3" height="3" fill="#f59e0b"/>
+    <rect x="544" y="236" width="3" height="3" fill="#f59e0b"/>
+    <rect x="547" y="236" width="3" height="3" fill="#f59e0b"/>
+    <rect x="550" y="236" width="3" height="3" fill="#f59e0b"/>
+    <rect x="553" y="236" width="3" height="3" fill="#f59e0b"/>
+    <rect x="547" y="239" width="3" height="3" fill="#f59e0b"/>
+    <rect x="550" y="239" width="3" height="3" fill="#f59e0b"/>
+    <rect x="544" y="242" width="3" height="3" fill="#64748b"/>
+    <rect x="547" y="242" width="3" height="3" fill="#64748b"/>
+    <rect x="550" y="242" width="3" height="3" fill="#64748b"/>
+    <rect x="553" y="242" width="3" height="3" fill="#64748b"/>
+    <rect x="541" y="245" width="3" height="3" fill="#64748b"/>
+    <rect x="544" y="245" width="3" height="3" fill="#64748b"/>
+    <rect x="547" y="245" width="3" height="3" fill="#64748b"/>
+    <rect x="550" y="245" width="3" height="3" fill="#64748b"/>
+    <rect x="553" y="245" width="3" height="3" fill="#64748b"/>
+    <rect x="556" y="245" width="3" height="3" fill="#64748b"/><text x="580" y="234" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700" fill="#f8fafc">NUSANTARA COMMUNITY</text><text x="580" y="250" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#f59e0b">● ACTIVE MODULE</text><rect x="532" y="264" width="348" height="16" fill="#161f2e"/><text x="540" y="276" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#f8fafc">&gt; 88+ Cities Developer Wall (/wall)</text><text x="540" y="296" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#94a3b8">· Realtime .indo.dev Explore</text><text x="540" y="312" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#94a3b8">· Auto-Synced DOMAINS.md Bot</text>
+
+  <!-- Center Pixel Core Hub -->
+  <polygon points="428,150 500,150 500,154 504,154 504,222 500,222 500,226 428,226 428,222 424,222 424,154 428,154" fill="#04060a"/>
+  <polygon points="424,146 496,146 496,150 500,150 500,218 496,218 496,222 424,222 424,218 420,218 420,150 424,150" fill="#ef3340" stroke="#283244" stroke-width="2"/>
+  <text x="460" y="176" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="800" fill="#ffffff">OPEN</text>
+  <text x="460" y="192" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="800" fill="#ffffff">INDO</text>
+  <text x="460" y="208" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.5" font-weight="700" fill="#fee2e2">CORE v2</text>
 </svg>
